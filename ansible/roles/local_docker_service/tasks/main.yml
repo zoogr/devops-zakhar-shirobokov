@@ -1,12 +1,7 @@
 ---
-- name: Установить Docker Python SDK
-  pip:
-    name: docker
-    state: present
 
 - name: Авторизоваться в Docker Hub
-  docker_login:
-    registry_url: "{{ registry_url }}"
+  community.docker.docker_login:
     username: "{{ docker_hub_user }}"
     password: "{{ docker_hub_token | default(lookup('env', 'DOCKER_HUB_TOKEN')) }}"
     reauthorize: true
