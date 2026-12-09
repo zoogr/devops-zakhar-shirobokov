@@ -1,8 +1,0 @@
----
-- name: Развернуть приложение из Docker Hub
-  hosts: localhost
-  connection: local
-  gather_facts: false
-
-  roles:
-    - local_docker_service

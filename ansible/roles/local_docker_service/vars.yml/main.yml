@@ -1,7 +1,0 @@
----
-registry_url: "docker.io"
-docker_hub_user: "{{ lookup('env', 'DOCKER_HUB_USER') | default('zoogr', true) }}"
-image_name: "{{ docker_hub_user }}/devops-zakhar-shirobokov:latest"
-container_name: "my-app"
-host_port: 5000
-container_port: 5000
